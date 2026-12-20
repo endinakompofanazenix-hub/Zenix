@@ -1,1 +1,94 @@
-
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b12">
+<meta name="description" content="ZENIX — South African gaming store. Level up your game.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>ZENIX | Gaming Store</title>
+<style>
+:root{--bg:#080b12;--panel:#111827;--panel2:#172235;--line:#27364d;--text:#f5f8ff;--muted:#aab7ca;--blue:#36a8ff;--cyan:#75d7ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#142d4c 0,transparent 45%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:13px 16px;background:#080b12ed;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}.logo{font-size:25px;font-weight:900;letter-spacing:6px}.tag{font-size:9px;letter-spacing:3px;color:var(--cyan);margin-top:3px}.topright{display:flex;gap:8px}.btn,.icon{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:11px;padding:10px 13px}.wrap{max-width:900px;margin:auto;padding:18px 15px 100px}.hero{border:1px solid #24517b;border-radius:22px;padding:25px 21px;background:linear-gradient(120deg,#10213a,#0c111c 65%,#102944);position:relative;overflow:hidden}.hero:after{content:"Z";position:absolute;right:5px;top:-35px;font-size:210px;font-weight:900;color:#3baaff12;pointer-events:none}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--cyan)}h1{font-size:36px;line-height:1.05;margin:13px 0}.hero p{color:#c1cee0;max-width:460px;line-height:1.5}.primary{background:linear-gradient(90deg,#168bfa,#55c8ff);color:#06101d;border:0;border-radius:11px;padding:12px 16px;font-weight:800}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:25px 0 12px}.sectionhead h2{font-size:19px;margin:0}.muted{color:var(--muted);font-size:12px;line-height:1.5}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.tile{border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#17263c,#101722);padding:17px 12px;min-height:108px}.tile b{display:block;font-size:13px;letter-spacing:1px;margin:5px 0}.tile span{font-size:11px;color:var(--muted)}.tile .mark{font-size:21px;color:var(--cyan)}.notice{background:#111e30;border:1px solid #294363;border-radius:13px;padding:13px;color:#c6d8ef;font-size:12px;line-height:1.55;margin-top:15px}.empty{border:1px dashed #3a4a61;border-radius:16px;text-align:center;padding:28px 17px;color:var(--muted);background:#0d131e}.empty strong{display:block;color:var(--text);font-size:16px;margin:8px 0}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:13px}.card h3{font-size:14px;margin:0 0 5px}.field{display:grid;gap:6px;margin:11px 0}.field label{font-size:12px;color:var(--muted)}input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:#0b111b;color:var(--text)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.bottom{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;justify-content:space-around;background:#080b12f5;border-top:1px solid var(--line);padding:8px 3px calc(8px + env(safe-area-inset-bottom))}.nav{border:0;background:none;color:var(--muted);font-size:10px;display:grid;justify-items:center;gap:3px}.nav b{font-size:19px}.nav.active{color:var(--cyan)}.hidden{display:none!important}.listrow{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px;border-bottom:1px solid var(--line)}.danger{background:#351d27;border:1px solid #693448;color:#ffdce5;border-radius:9px;padding:8px}.pill{font-size:10px;padding:5px 8px;border-radius:20px;background:#15314a;color:#9ddaff}.actions{display:flex;gap:8px;flex-wrap:wrap}.small{font-size:11px;padding:8px 10px}.footer{margin-top:25px;text-align:center;color:#718098;font-size:10px;line-height:1.6}
+@media(min-width:650px){.hero{padding:36px}.hero h1{font-size:46px}.tiles{gap:14px}.tile{padding:22px}.grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div><div class="logo">ZENIX</div><div class="tag">LEVEL UP YOUR GAME</div></div>
+ <div class="topright"><button class="icon" onclick="go('cart')">Cart <span id="cartCount">0</span></button><button class="icon" onclick="go('owner')">Owner</button></div>
+</header>
+<main class="wrap">
+<section id="home">
+ <div class="hero"><div class="eyebrow">SOUTH AFRICA • ONLINE GAMING STORE</div><h1>Find your next<br>level.</h1><p>A gaming-focused store in the making. Premium and affordable ranges, with nationwide delivery planned across South Africa.</p><button class="primary" onclick="go('shop')">Explore the store</button></div>
+ <div class="sectionhead"><h2>Shop departments</h2><span class="pill">COMING SOON</span></div>
+ <div class="tiles">
+  <div class="tile"><div class="mark">✦</div><b>ZENIX ELITE</b><span>Premium range</span></div>
+  <div class="tile"><div class="mark">◇</div><b>ZENIX CORE</b><span>Affordable range</span></div>
+  <div class="tile"><div class="mark">＋</div><b>ZENIX ACCESSORIES</b><span>Gaming extras</span></div>
+ </div>
+ <div class="notice"><b>Launching in stages</b><br>We are preparing our supplier relationships, product catalogue and delivery process. No products are listed yet, so nothing can be purchased at this stage.</div>
+ <div class="sectionhead"><h2>Featured products</h2><span class="muted">0 listings</span></div>
+ <div class="empty"><div style="font-size:28px">✧</div><strong>Our shelves are getting ready.</strong>No electronics have been added, just as requested. Check back when the first collection is ready.</div>
+ <div class="footer">ZENIX • LEVEL UP YOUR GAME<br>Independent South African gaming store concept</div>
+</section>
+<section id="shop" class="hidden">
+ <div class="sectionhead"><h2>Shop ZENIX</h2><span class="pill">CATALOGUE NOT OPEN</span></div>
+ <p class="muted">Choose a department when products become available.</p>
+ <div class="tiles"><div class="tile"><b>ZENIX ELITE</b><span>Premium range</span></div><div class="tile"><b>ZENIX CORE</b><span>Affordable range</span></div><div class="tile"><b>ACCESSORIES</b><span>Gaming extras</span></div></div>
+ <div class="empty" style="margin-top:15px"><strong>No products available yet</strong>The product catalogue is intentionally empty. We won't display or advertise items until you add and verify them.</div>
+</section>
+<section id="favourites" class="hidden">
+ <div class="sectionhead"><h2>Favourites ♡</h2></div><div class="empty"><strong>No saved items yet</strong>When products are added, customers will be able to save their favourites here.</div>
+</section>
+<section id="cart" class="hidden">
+ <div class="sectionhead"><h2>Shopping cart</h2></div><div class="empty"><strong>Your cart is empty</strong>There are no products available to add yet.</div><div class="notice">Checkout and payments are not active. ZENIX will not ask you or customers to enter bank-card details in this prototype.</div>
+</section>
+<section id="orders" class="hidden">
+ <div class="sectionhead"><h2>Orders</h2></div><div class="empty"><strong>No orders yet</strong>Orders will be available once the store is launched and its secure order system is connected.</div>
+</section>
+<section id="profile" class="hidden">
+ <div class="sectionhead"><h2>About ZENIX</h2></div><div class="card"><h3>LEVEL UP YOUR GAME</h3><p class="muted">ZENIX is a South African gaming electronics store concept offering a planned mix of premium branded and more affordable products.</p><p class="muted">The goal is to serve customers nationwide, with both ready-stock items and clearly marked pre-orders once supplier arrangements are confirmed.</p></div>
+ <div class="notice"><b>Payments and privacy</b><br>No bank details, card numbers, ID numbers or customer payment information are requested or stored in this prototype. Secure payment services can be considered later, when the business is ready.</div>
+</section>
+<section id="owner" class="hidden">
+ <div class="sectionhead"><h2>Store owner area</h2><span class="pill">LOCAL DEMO</span></div>
+ <div class="notice"><b>Private owner tools — prototype only</b><br>This demo area is not password-protected and changes are saved only in this browser on this device. Do not use it for real customer or business information. A secure owner login and online database are needed before launch.</div>
+ <div class="card" style="margin-top:13px">
+  <h3>Prepare a product listing</h3><p class="muted">The catalogue starts empty. You can test how adding a listing would work later. Nothing is preloaded.</p>
+  <form id="productForm">
+   <div class="field"><label>Product title</label><input id="pname" required placeholder="Enter a product name when ready"></div>
+   <div class="formgrid">
+    <div class="field"><label>Department</label><select id="pcat"><option>ZENIX ELITE</option><option>ZENIX CORE</option><option>ZENIX ACCESSORIES</option></select></div>
+    <div class="field"><label>Listing type</label><select id="ptype"><option>Ready stock</option><option>Pre-order</option></select></div>
+   </div>
+   <div class="formgrid"><div class="field"><label>Price (R)</label><input id="pprice" type="number" min="1" step="0.01" required placeholder="0.00"></div><div class="field"><label>Available quantity</label><input id="pqty" type="number" min="0" step="1" value="0"></div></div>
+   <div class="field"><label>Short description</label><textarea id="pdesc" rows="2" placeholder="Add details after confirming the product with your supplier"></textarea></div>
+   <button class="primary" type="submit">Save demo listing</button>
+  </form>
+ </div>
+ <div class="sectionhead"><h2>Your demo listings</h2><button class="btn small" onclick="clearListings()">Clear all</button></div><div id="ownerListings" class="empty">No listings created.</div>
+</section>
+</main>
+<nav class="bottom">
+ <button class="nav active" data-id="home" onclick="go('home')"><b>⌂</b>Home</button>
+ <button class="nav" data-id="shop" onclick="go('shop')"><b>⌕</b>Shop</button>
+ <button class="nav" data-id="favourites" onclick="go('favourites')"><b>♡</b>Saved</button>
+ <button class="nav" data-id="cart" onclick="go('cart')"><b>🛒</b>Cart</button>
+ <button class="nav" data-id="orders" onclick="go('orders')"><b>▤</b>Orders</button>
+</nav>
+<script>
+let listings=JSON.parse(localStorage.getItem('zenixListings')||'[]');
+function go(id){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.nav').forEach(n=>n.classList.toggle('active',n.dataset.id===id));if(id==='owner')renderListings();window.scrollTo({top:0,behavior:'smooth'})}
+function renderListings(){let el=document.getElementById('ownerListings');if(!listings.length){el.className='empty';el.textContent='No listings created.';return}el.className='card';el.innerHTML=listings.map((p,i)=>`<div class="listrow"><div><b>${esc(p.name)}</b><div class="muted">${esc(p.cat)} · ${esc(p.type)} · R${Number(p.price).toFixed(2)}</div></div><button class="danger" onclick="deleteListing(${i})">Delete</button></div>`).join('')}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+document.getElementById('productForm').addEventListener('submit',e=>{e.preventDefault();listings.push({name:document.getElementById('pname').value,cat:document.getElementById('pcat').value,type:document.getElementById('ptype').value,price:document.getElementById('pprice').value,qty:document.getElementById('pqty').value,desc:document.getElementById('pdesc').value});localStorage.setItem('zenixListings',JSON.stringify(listings));e.target.reset();renderListings();alert('Demo listing saved on this device only. It is not published online.')});
+function deleteListing(i){listings.splice(i,1);localStorage.setItem('zenixListings',JSON.stringify(listings));renderListings()}
+function clearListings(){if(confirm('Delete all demo listings from this device?')){listings=[];localStorage.setItem('zenixListings','[]');renderListings()}}
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}</script>
+</body></html>
